@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Приют Мурлыка</title>
+  <meta name="description" content="Приют «Мурлыка»: привитые, стерилизованные коты и котята ищут любящую семью.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Nunito:wght@400;600;800&family=Caveat:wght@700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+
+  <!-- ===== Шапка ===== -->
+  <header class="header">
+    <div class="wrap header-row">
+      <a class="logo" href="#top">
+        <img class="logo-icon" src = "logo.jpg">
+        Мурлыка
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="#cats">Наши коты</a>
+        <a href="#how">Как забрать домой</a>
+        <a href="#help">Помочь</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+
+
+      <!-- Кнопка-бургер: видна только на узких экранах -->
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav"
+        aria-label="Открыть меню">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Главный экран ===== -->
+    <div class="wrap hero">
+      <div class="hero-text">
+        <h1>Подарите дом - обретите друга</h1>
+        <p class="hero-lead">
+          Каждый кот здесь ждёт своего человека. Подарите дом одному из них!
+        </p>
+        <div class="hero-btns">
+          <a class="btn" href="#cats">Посмотреть котов</a>
+          <a class="btn btn-light" href="#how">Как устроено</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="photo bg-pink arch">
+          <img src="Exotic Shorthair kitten.jpg" alt="">
+        </div>
+
+        <p class="sticker sticker-round">уже<br>дома<br>50+ котов</p>
+        <p class="sticker sticker-note">Ищем семью для<strong> 7 котов</strong></p>
+      </div>
+    </div>
+
+    <!-- ===== Полоса с цифрами ===== -->
+    <div class="facts">
+      <ul class="wrap facts-list">
+        <li><strong>50+</strong> счастливых историй</li>
+        <li><strong>100%</strong> привиты, стерилизованы и с чипом</li>
+        <li><strong>24/7</strong>мы на связи и готовы помочь</li>
+        <li><strong>Бесплатно</strong>стоимость будущей радости</li>
+      </ul>
+    </div>
+
+    <!-- ===== Коты ===== -->
+    <section class="section" id="cats">
+      <div class="wrap">
+        <div class="section-head">
+            <h2>Знакомьтесь, они ищут именно вас</h2>
+
+          <div class="filter" role="group" aria-label="Фильтр по возрасту">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Все</button>
+            <button class="filter-btn" type="button" data-filter="kitten" aria-pressed="false">Котята</button>
+            <button class="filter-btn" type="button" data-filter="adult" aria-pressed="false">Взрослые</button>
+          </div>
+        </div>
+
+        <div class="cats">
+
+          <article class="cat" data-age="kitten">
+            <div class="photo bg-lemon square">
+             <img src="Fluffy kitty_.jpg" alt="">
+            </div>
+            <h3 class="cat-name">Пончик</h3>
+            <p class="cat-info">4 месяца · мальчик</p>
+            <p class="cat-text">Игривый котёнок, отличный компаньон для активной семьи. Любит вкусно покушать.</p>
+            <ul class="tags">
+              <li class="tag">игривый</li>
+              <li class="tag bg-pink">лоток знает</li>
+            </ul>
+            <a class="btn btn-sm" href="#how">Хочу познакомиться</a>
+          </article>
+
+          <article class="cat" data-age="adult">
+            <div class="photo bg-mint square">
+             <img src="cat3.jpg" alt="">
+            </div>
+            <h3 class="cat-name">Маркиз</h3>
+            <p class="cat-info">3 года · мальчик</p>
+            <p class="cat-text">Ласковый кот. Предпочитает спокойный отдых.</p>
+            <ul class="tags">
+              <li class="tag bg-mint">спокойный</li>
+              <li class="tag">ладит с детьми</li>
+            </ul>
+            <a class="btn btn-sm" href="#how">Хочу познакомиться</a>
+          </article>
+
+          <article class="cat" data-age="adult">
+            <div class="photo bg-mint square">
+             <img src="cat5.jpg" alt="">
+            </div>
+            <h3 class="cat-name">Муся</h3>
+            <p class="cat-info">4 года · девочка</p>
+            <p class="cat-text">Быстро привыкает к людям. Обожает чесание за ушком.</p>
+            <ul class="tags">
+              <li class="tag bg-peach">ласковая</li>
+              <li class="tag">к другим котам спокойно</li>
+            </ul>
+            <a class="btn btn-sm" href="#how">Хочу познакомиться</a>
+          </article>
+
+          <article class="cat" data-age="kitten">
+            <div class="photo bg-peach square">
+            <img src="cat4.jpg" alt="">
+            </div>
+            <h3 class="cat-name">Пуша</h3>
+            <p class="cat-info">5 месяцев · девочка</p>
+            <p class="cat-text">Активная и ласковая кошка, бастро привыкает к новому дому.</p>
+            <ul class="tags">
+              <li class="tag">непоседа</li>
+              <li class="tag bg-lemon">ест сама</li>
+            </ul>
+            <a class="btn btn-sm" href="#how">Хочу познакомиться</a>
+          </article>
+
+          <article class="cat" data-age="adult">
+            <div class="photo bg-pink square">
+              <img src="cat2.jpg" alt="">
+            </div>
+            <h3 class="cat-name">Барон</h3>
+            <p class="cat-info">5 лет · мальчик</p>
+            <p class="cat-text">Дружелюбный кот для спокойной домашней жизни </p>
+            <ul class="tags">
+              <li class="tag">взрослый</li>
+              <li class="tag">любит тишину</li>
+            </ul>
+            <a class="btn btn-sm" href="#how">Хочу познакомиться</a>
+          </article>
+
+          <article class="cat" data-age="kitten">
+            <div class="photo bg-mint square">
+              <img src="Scottish Fold Cat Breed Guide_ Care, Health & Size Breed Information & Insights | Basepaws.jpg" alt="">
+            </div>
+            <h3 class="cat-name">Тучка</h3>
+            <p class="cat-info">3 месяца · девочка</p>
+            <p class="cat-text">Серый комочек с огромными глазами. Пока учится не бояться пылесоса.</p>
+            <ul class="tags">
+              <li class="tag bg-mint">малышка</li>
+              <li class="tag">привита</li>
+            </ul>
+            <a class="btn btn-sm" href="#how">Хочу познакомиться</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Как забрать кота ===== -->
+    <section class="section tight" id="how">
+      <div class="wrap">
+        <div class="steps">
+          <h2>Как забрать кота домой</h2>
+          <ol class="steps-list">
+            <li>
+              <h3>Выберите</h3>
+              <p>Посмотрите карточки и оставьте заявку на того, кто вам понравился.</p>
+            </li>
+            <li>
+              <h3>Приезжайте в гости</h3>
+              <p>Познакомьтесь с котом в приюте. Можно приезжать несколько раз.</p>
+            </li>
+            <li>
+              <h3>Подпишите договор</h3>
+              <p>Мы отдаём кота с паспортом, прививками и чипом.</p>
+            </li>
+            <li>
+              <h3>Мы на связи</h3>
+              <p>Первый месяц подсказываем по питанию и привыканию к дому.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Помощь приюту ===== -->
+    <section class="section" id="help">
+      <div class="wrap help">
+        <div class="photo blob">
+          <img src="cat1.jpg" alt="">
+        </div>
+
+        <div>
+          <h2>Нельзя взять кота? Можно помочь тем, кто ещё ждёт</h2>
+
+          <div class="sums" role="group" aria-label="Сумма помощи">
+            <button class="sum-btn" type="button" aria-pressed="false"
+              data-text="Хватит на пачку корма для одного кота на неделю.">300 ₽</button>
+            <button class="sum-btn" type="button" aria-pressed="true"
+              data-text="Это наполнитель для лотков на три дня во всём приюте.">700 ₽</button>
+            <button class="sum-btn" type="button" aria-pressed="false"
+              data-text="Покроет вакцинацию одного котёнка.">1500 ₽</button>
+            <button class="sum-btn" type="button" aria-pressed="false"
+              data-text="Стерилизация кота.">4000 ₽</button>
+          </div>
+
+          <p class="sum-text" id="sum-text" aria-live="polite">
+            Это наполнитель для лотков на три дня во всём приюте.
+          </p>
+          <a class="btn" href="#contacts">Помочь приюту</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Вопросы ===== -->
+    <section class="section tight" id="faq">
+      <div class="wrap">
+        <h2 class="faq-title">Частые вопросы</h2>
+        <div class="faq">
+          <details>
+            <summary>Сколько стоит взять кота?</summary>
+            <p>Кот отдаётся бесплатно. Мы просим только заботиться о нём и присылать иногда фотографии.</p>
+          </details>
+          <details>
+            <summary>Можно ли взять кота, если дома есть другие животные?</summary>
+            <p>Можно. Расскажите нам о питомцах, и мы подберём кота с подходящим характером.</p>
+          </details>
+          <details>
+            <summary>Что, если кот не приживётся?</summary>
+            <p>В течение 14 дней вы можете вернуть его в приют без объяснений. Мы поймём.</p>
+          </details>
+          <details>
+            <summary>Можно ли стать волонтёром?</summary>
+            <p>Да. Нужны люди, чтобы играть с котиками, ухаживать за ними и помогать на выходных.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Подвал ===== -->
+  <footer class="footer" id="contacts">
+    <div class="wrap footer-row">
+      <div>
+        <h2>Приезжайте знакомиться!</h2>
+        <p>Мы рады гостям каждый день.</p>
+      </div>
+      <address>
+        <h3>Адрес</h3>
+        <p>г. Санкт-Петербург<br>Режим работы: 11:00-19:00 <br>Ежедневно</p>
+      </address>
+
+      <div>
+        <h3>Связаться</h3>
+        <p>
+          <a href="tel:+70000000000">+7 (000) 000-00-00</a><br>
+          <a href="mailto:hello@example.ru">example@mail.ru</a><br>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
